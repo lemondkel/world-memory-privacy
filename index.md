@@ -1,4 +1,6 @@
-# World Memory: Pegadas do Brasil
+# História do Brasil: Jogo Quiz (World Memory: História Brasil)
+
+App: com.lemondkel.worldmemory.brasil · Desenvolvedor / 운영자 / Developer: LEMONFREE (Lee Dujong / 이두종) · gkwkdlawoa@gmail.com
 
 Última atualização / 최종 업데이트 / Last updated: 2026-11-17
 
