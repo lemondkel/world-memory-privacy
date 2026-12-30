@@ -6,9 +6,12 @@
 <table><tr><th>항목</th><th>쓰는 곳</th></tr>
 <tr><td>근무 시간, 번 돈, 건수, 거리, 지출, 메모, 입금 확인</td><td>남은 돈과 시급, 입금일, 세금 어림, 그래프</td></tr>
 <tr><td>부를 이름, 쓰는 앱, 탈것과 비용, 목표, 지역 등 설정</td><td>화면 표시와 계산</td></tr></table>
-<p>기기의 위치, 연락처, 통화 기록은 읽지 않습니다. 배달·대리 앱의 아이디와 비밀번호도 묻지 않습니다.</p>
+<p>연락처와 통화 기록은 읽지 않고, 기기의 현재 위치를 요청하거나 이동을 추적하지 않습니다. 배달·대리 앱의 아이디와 비밀번호도 묻지 않습니다.</p>
 <h2>2. 캡처</h2>
 <p>고르거나 공유한 정산 캡처는 기기 안에서 글자만 읽고 저장하지 않으며 밖으로 보내지 않습니다. iPhone과 iPad에서는 Apple Vision이, Android에서는 Google ML Kit이 읽습니다. ML Kit은 기기와 앱의 정보, 설치마다 붙는 번호, 성능과 오류 같은 진단 정보를 Google에 보낼 수 있습니다. 캡처와 읽은 글은 보내지 않습니다.</p>
+<h2>2-1. 동선 지도 (1.1.0부터, 사진을 허용했을 때만)</h2>
+<p>동선 지도는 기기의 갤러리에서 카메라로 찍은 사진을 날짜로 찾아 사진 파일에 적힌 찍은 시간과 위치를 읽고, 지도 위에 작은 사진으로 이어 보여 줍니다. 사진, 찍은 시간, 위치는 <b>기기 안에서만</b> 쓰며 운영자나 다른 곳으로 보내지 않고 앱에 따로 저장하지 않습니다. 고른 사진만 허용할 수 있고, 휴대폰 설정에서 언제든 끌 수 있습니다.</p>
+<p>지도 그림은 OpenFreeMap(openfreemap.org, 오픈스트리트맵 자료) 서버에서 내려받습니다. 이때 화면에 보이는 지역의 지도 조각 번호와 접속 주소(IP)가 그 서버에 전해집니다. 사진이나 사진의 정확한 좌표는 보내지 않습니다. 앱의 지도 설정에서 지도 그림을 끄면 빈 바탕에 동선만 그리고 아무것도 보내지 않습니다.</p>
 <h2>3. 서버로 가는 정보</h2>
 <table><tr><th>기능</th><th>항목과 처리</th><th>보관</th></tr>
 <tr><td>iPad 연결과 백업 (켰을 때만)</td><td>1항의 기록과 설정. 기기에서 암호로 잠근 뒤 올립니다. 여는 열쇠는 연결 코드와 연결한 기기에만 있어 운영자는 내용을 볼 수 없습니다. 기록을 맞추는 데 필요한 무작위 방 번호와 기기 번호, 항목 번호, 고친 시각은 잠기지 않습니다.</td><td>앱에서 "서버 기록까지 지우기"를 누르면 바로 삭제. 400일 동안 쓰지 않으면 자동 삭제</td></tr>
@@ -22,7 +25,7 @@
 <tr><td>Cloudflare, Inc. (미국 등 전 세계 데이터 센터, privacyquestions@cloudflare.com)</td><td>3, 4항의 정보. 서버 운영</td><td>3, 4항의 보관 기간까지</td></tr></table>
 <p>기능을 쓰는 순간 암호화된 인터넷 연결로 전송됩니다. 원하지 않으면 백업과 동네 시급을 켜지 않고 의견을 보내지 않으면 되며, 나머지 기능은 그대로 쓸 수 있습니다. 어떤 정보도 팔지 않습니다.</p>
 <h2>6. 권한 (모두 선택)</h2>
-<p>알림: 정산일과 운행 예정. 카메라와 사진: 정산 화면을 골라 읽을 때. 허용하지 않아도 다른 기능은 그대로 쓸 수 있습니다.</p>
+<p>알림: 정산일과 운행 예정. 카메라: 정산 화면을 찍을 때. 사진: 정산 화면을 골라 읽을 때와 동선 지도에서 사진의 찍은 시간과 위치를 읽을 때. 허용하지 않아도 다른 기능은 그대로 쓸 수 있습니다.</p>
 <h2>7. 공유와 외부 링크</h2>
 <p>기록 카드, 엑셀 파일, 연결 코드를 보내면 사용자가 고른 앱으로 전달됩니다. 연결 코드에는 기록을 여는 열쇠가 들어 있으니 다른 사람에게 보내지 마세요.</p>
 <h2>8. 삭제와 내 권리</h2>
@@ -30,8 +33,8 @@
 <h2>9. 바뀌는 내용</h2>
 <p>방침이 바뀌면 이 페이지에 날짜와 함께 알립니다.</p>
 <h2>이용 통계 (Google 애널리틱스)</h2>
-<p>2026년 12월 30일 이후에 나온 버전부터는 앱을 고치는 데 쓰려고 Google LLC(미국)의 Firebase용 Google 애널리틱스를 씁니다. 연 화면의 이름, 앱을 연 횟수와 쓴 시간, 기기 종류, 운영체제와 앱 버전, 언어, 접속 주소(IP)로 짐작한 대략의 지역, 앱을 설치할 때마다 새로 만들어지는 식별자가 암호화된 연결로 미국 등에 있는 Google 서버로 보내져 최대 14개월 보관됩니다. 근무, 수입, 지출 기록은 보내지 않습니다. 통계에는 광고 ID를 쓰지 않으며 다른 앱에서 한 일을 추적하지 않습니다. 앱을 지우면 더 보내지 않고, 통계를 원하지 않거나 지우고 싶으면 문의 메일로 알려 주십시오.</p>
+<p>2026년 12월 30일 이후에 나온 버전부터는 앱을 고치는 데 쓰려고 Google LLC(미국)의 Firebase용 Google 애널리틱스를 씁니다. 연 화면의 이름, 앱을 연 횟수와 쓴 시간, 기기 종류, 운영체제와 앱 버전, 언어, 접속 주소(IP)로 짐작한 대략의 지역, 앱을 설치할 때마다 새로 만들어지는 식별자가 암호화된 연결로 미국 등에 있는 Google 서버로 보내져 최대 14개월 보관됩니다. 근무, 수입, 지출 기록과 사진, 사진의 위치는 보내지 않습니다. 통계에는 광고 ID를 쓰지 않으며 다른 앱에서 한 일을 추적하지 않습니다. 앱을 지우면 더 보내지 않고, 통계를 원하지 않거나 지우고 싶으면 문의 메일로 알려 주십시오.</p>
 <h2>Privacy Policy (English)</h2>
-<p>Namneuncall has no account and no ads. Records you enter (shifts, earnings, costs, settings) stay on your device by default. Earnings screenshots are read on the device (Apple Vision on iOS, Google ML Kit on Android), never stored or uploaded; ML Kit may send device and app information, a per-installation identifier and performance or error diagnostics to Google. Our server on Cloudflare receives data only when you use these features: (1) backup and iPad link: your records, encrypted on the device with a key we never receive, plus random room, device and item identifiers and change times, deleted when you tap delete or after 400 days without use; (2) regional averages, off by default: the province you pick, vehicle type, last week's hourly amounts per app and a random value that changes weekly, kept 12 weeks; (3) feedback you write, kept 180 days. Payout and holiday rules are downloaded about once a day. IP addresses are hashed only for same-day rate limits. The app does not use location and we never sell data. Data may be processed outside Korea, including the United States. For adults 18 and over. Contact: gkwkdlawoa@gmail.com.</p>
-<p>Versions released after 30 December 2026 use Google Analytics for Firebase (Google LLC, USA) to improve the app. It receives screen names, app opens and time used, device model, OS and app version, language, approximate region from IP and an identifier created for each installation, kept for up to 14 months. Shifts, earnings and costs are never included. We do not use the advertising ID for this and do not track you across other apps.</p>
+<p>Namneuncall has no account and no ads. Records you enter (shifts, earnings, costs, settings) stay on your device by default. Earnings screenshots are read on the device (Apple Vision on iOS, Google ML Kit on Android), never stored or uploaded; ML Kit may send device and app information, a per-installation identifier and performance or error diagnostics to Google. Our server on Cloudflare receives data only when you use these features: (1) backup and iPad link: your records, encrypted on the device with a key we never receive, plus random room, device and item identifiers and change times, deleted when you tap delete or after 400 days without use; (2) regional averages, off by default: the province you pick, vehicle type, last week's hourly amounts per app and a random value that changes weekly, kept 12 weeks; (3) feedback you write, kept 180 days. Payout and holiday rules are downloaded about once a day. IP addresses are hashed only for same-day rate limits. From version 1.1.0, if you allow photo access, the route map reads the capture time and location saved in your camera photos on the device and shows them as thumbnails on a map; photos, times and coordinates are not uploaded or stored by the app. Map images are downloaded from OpenFreeMap, which receives the map tile numbers of the area on screen and your IP address; you can turn map images off in the map settings. The app does not request your current location or track you, and we never sell data. Data may be processed outside Korea, including the United States. For adults 18 and over. Contact: gkwkdlawoa@gmail.com.</p>
+<p>Versions released after 30 December 2026 use Google Analytics for Firebase (Google LLC, USA) to improve the app. It receives screen names, app opens and time used, device model, OS and app version, language, approximate region from IP and an identifier created for each installation, kept for up to 14 months. Shifts, earnings, costs, photos and photo locations are never included. We do not use the advertising ID for this and do not track you across other apps.</p>
 </body></html>
